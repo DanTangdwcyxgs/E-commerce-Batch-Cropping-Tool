@@ -4,6 +4,8 @@
 
 图片只在浏览器中处理，不会上传到服务器，也不需要注册账号或填写 API Key。
 
+**在线使用：** <https://dantangdwcyxgs.github.io/E-commerce-Batch-Cropping-Tool/>
+
 ## 主要功能
 
 - 一次导入多张 JPG、PNG、WebP 等浏览器支持的图片。
